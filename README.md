@@ -4,7 +4,7 @@
   <img src="./assets/banner.svg" alt="Jared Aguilera Banner" width="100%" />
 
   <!-- animated line divider -->
-  <img src="./assets/linea.svg" alt="Animated Line" width="100%" />
+  <img src="./assets/linea3.svg" alt="Animated Line" width="100%" />
 
   <br />
 
@@ -36,14 +36,14 @@
 
 <!-- section divider line -->
 <div align="center">
-  <img src="./assets/linea.svg" alt="Animated Line" width="100%" />
+  <img src="./assets/linea3.svg" alt="Animated Line" width="100%" />
 </div>
 
 <br />
 
 <!-- about me section -->
 <div align="center">
-  <b><font size="6">🌙 About Me</font></b>
+  <h3>🌙 About Me</h3>
 </div>
 
 <br />
@@ -62,7 +62,7 @@
 
 <!-- section divider line -->
 <div align="center">
-  <img src="./assets/linea.svg" alt="Animated Line" width="100%" />
+  <img src="./assets/linea3.svg" alt="Animated Line" width="100%" />
 </div>
 
 <br />
@@ -70,7 +70,7 @@
 <!-- tech stack section -->
 <div align="center">
 
-  <b><font size="6">🛠️ My Tech Stack</font></b>
+  <h3>🛠️ My Tech Stack</h3>
 
   <h4>Languages</h4>
   <p>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 6" width="100%">
+  <style>
+    @keyframes cyclicDraw {
+      0% {
+        stroke-dashoffset: 800;
+        opacity: 0.2;
+      }
+      40% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+      60% {
+        stroke-dashoffset: 0;
+        opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: -800;
+        opacity: 0.2;
+      }
+    }
+
+    .animated-line {
+      stroke: #ffffff;
+      stroke-width: 2;
+      stroke-dasharray: 800;
+      stroke-linecap: round;
+      animation: cyclicDraw 3.5s ease-in-out infinite;
+      filter: drop-shadow(0 0 3px #ffffff);
+    }
+  </style>
+  <line x1="0" y1="3" x2="800" y2="3" class="animated-line" />
+</svg>
